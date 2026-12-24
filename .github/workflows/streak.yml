@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Generate streak card
-        uses: zients/github-readme-streak-stats@v2
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&disable_animations=true&date_format=M j
           path: profile/streak.svg
